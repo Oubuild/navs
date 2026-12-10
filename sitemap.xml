@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://nav.ryanuo.cc/</loc>
+    <loc>https://oubuild.github.io/navs/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://nav.ryanuo.cc/common</loc>
+    <loc>https://oubuild.github.io/navs/common</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nav.ryanuo.cc/frontend</loc>
+    <loc>https://oubuild.github.io/navs/frontend</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nav.ryanuo.cc/rust</loc>
+    <loc>https://oubuild.github.io/navs/rust</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nav.ryanuo.cc/library</loc>
+    <loc>https://oubuild.github.io/navs/library</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://nav.ryanuo.cc/tools</loc>
+    <loc>https://oubuild.github.io/navs/tools</loc>
     <priority>0.8</priority>
   </url>
 </urlset>

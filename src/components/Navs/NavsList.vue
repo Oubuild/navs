@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { NavGroup, NavLink } from '~/types'
 import { omit } from 'lodash-es'
-import { useDraggable, useStorage } from '@vueuse/core'
-import { computed, ref, watch } from 'vue'
+import { useStorage } from '@vueuse/core'
+import { computed } from 'vue'
 
 import { slug } from '~/utils'
 import NavItem from '~/components/Navs/NavItem.vue'
@@ -11,17 +11,6 @@ const props = defineProps<{ groups: NavGroup[] }>()
 
 // 最近访问过的站点存在 localStorage，刷新后依然排在最前面
 const usedNavs = useStorage<NavLink[]>('used-navs', [])
-const el = ref<HTMLElement | null>(null)
-// 使用 useStorage 保存坐标位置
-const tocPosition = useStorage('draggablePosition', { x: 18, y: 130 })
-const { style, x, y } = useDraggable(el, {
-  initialValue: { x: tocPosition.value.x, y: tocPosition.value.y },
-})
-
-watch([x, y], ([newX, newY]) => {
-  tocPosition.value.x = newX
-  tocPosition.value.y = newY
-})
 
 const pros = computed<NavGroup[]>(() => {
   if (usedNavs.value.length === 0)
@@ -67,7 +56,7 @@ function handleNav(link: NavLink) {
       :style="{ '--enter-stage': cidx + 1 }"
       class="mb-6"
     >
-      <h4 :id="slug(group.title)" class="mb-2 text-[1rem] font-bold op75">
+      <h4 :id="slug(group.title)" class="mb-2 scroll-mt-4 text-[1rem] font-bold op75">
         {{ group.title }}
       </h4>
       <ul class="flex flex-wrap list-disc list-inside items-start gap-x-4">
@@ -82,21 +71,6 @@ function handleNav(link: NavLink) {
       </ul>
     </div>
     <div>
-      <div
-        ref="el"
-        class="table-of-contents"
-        :style="style"
-        style="position: fixed"
-      >
-        <div class="table-of-contents-anchor">
-          <div class="i-ri-menu-2-fill cursor-move" />
-        </div>
-        <ul>
-          <li v-for="group of pros" :key="group.title">
-            <a :href="`#${slug(group.title)}`">{{ group.title }}</a>
-          </li>
-        </ul>
-      </div>
       <hr>
       <div class="slide-enter font-size-3.6 animate-delay-800!">
         如果你有想收录的站点，欢迎提

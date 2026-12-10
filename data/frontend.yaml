@@ -1,0 +1,147 @@
+title: 前端
+desc: React / Vue / CSS 生态与周边
+groups:
+- title: React生态
+  links:
+  - name: React
+    link: https://zh-hans.react.dev/
+    desc: React 中文翻译文档。
+    icon: i-teenyicons-react-solid
+    tags:
+    - 翻译
+  - name: React Router
+    link: https://reactrouter.com
+    desc: React 应用的导航路由解决方案。
+    image: https://reactrouter.com/favicon-light.png
+  - name: Next.js
+    link: https://nextjs.org
+    desc: Vercel 出品的全栈 React 框架，用于 Web 开发。
+    icon: i-cib-next-js
+  - name: UmiJS
+    link: https://umijs.org
+    desc: 可扩展、基于路由的前端框架，拥有丰富的插件。
+    image: https://img.alicdn.com/tfs/TB1YHEpwUT1gK0jSZFhXXaAtVXa-28-27.svg
+  - name: Ant Design
+    link: https://ant-design.antgroup.com
+    desc: 全球第二受欢迎的 React UI 框架。
+    image: https://gw.alipayobjects.com/zos/rmsportal/rlpTLlbMzTNYuZGGCVYM.png
+    tags:
+    - 电脑
+  - name: Ant Design Mobile
+    link: http://ant-design-mobile.antgroup.com
+    desc: 构建移动网络应用的基础 UI 组件。
+    image: https://gw.alipayobjects.com/zos/bmw-prod/69a27fcc-ce52-4f27-83f1-c44541e9b65d.svg
+    tags:
+    - 手机
+  - name: Mantine
+    link: https://mantine.dev
+    desc: 现代 React 组件库和钩子集合。
+    image: https://mantine.dev/favicon.svg
+    tags:
+    - 组件
+  - name: zustand
+    link: https://docs.pmnd.rs/zustand/getting-started/introduction
+    desc: 最小且灵活的状态管理库。
+    image: https://zustand-demo.pmnd.rs/favicon.ico
+  - name: Valtio
+    link: https://valtio.pmnd.rs
+    desc: 使代理状态对 React 和 Vanilla 简单化。
+    icon: i-mdi-alpha-v-box-outline
+  - name: Jotai
+    link: https://jotai.jscn.org
+    desc: React 的原始且灵活的状态管理。
+    image: https://jotai.jscn.org/favicon.svg
+  - name: Redux
+    link: https://cn.redux.js.org
+    desc: JavaScript 应用的可预测状态容器。
+    image: https://cn.redux.js.org/img/favicon/favicon.ico
+  - name: MobX
+    link: https://zh.mobx.js.org
+    desc: 响应式状态管理库。
+    image: https://zh.mobx.js.org/assets/mobx.png
+  - name: ahooks
+    link: https://ahooks.js.org
+    desc: 高效的 React Hooks 集合。
+    image: https://ahooks.js.org/simple-logo.svg
+- title: Vue生态
+  links:
+  - name: Vue3
+    link: https://cn.vuejs.org
+    desc: Vue.js 是一个渐进式 JavaScript 框架。
+    image: https://cn.vuejs.org/logo.svg
+  - name: Vue2
+    link: https://v2.cn.vuejs.org/
+    desc: Vue.js 是一个渐进式 JavaScript 框架。
+    image: https://cn.vuejs.org/logo.svg
+    tags:
+    - 弃用
+  - name: Vue Router
+    link: https://router.vuejs.org
+    desc: Vue.js 的官方路由管理器
+    image: https://router.vuejs.org/logo.svg
+  - name: Pinia
+    link: https://pinia.vuejs.org
+    desc: 直观、类型安全、轻量且灵活的 Vue 存储管理库
+    image: https://pinia.vuejs.org/logo.svg
+  - name: Nuxt.js
+    link: https://nuxt.com
+    desc: Nuxt 是一个开源框架，让web开发变得直观且强大
+    image: https://nuxt.com/icon.png
+  - name: VueUse
+    link: https://vueuse.org
+    desc: Vue 组合式API实用工具集合
+    image: https://vueuse.org/favicon.ico
+  - name: Element Plus
+    link: https://element-plus.org
+    desc: 基于 Vue 3 构建的设计师和开发者适用的组件库
+    image: https://element-plus.org/images/element-plus-logo-small.svg
+  - name: Ant Design Vue
+    link: https://antdv.com
+    desc: 基于 Ant Design 和 Vue 的企业级 UI 组件库
+    image: https://aliyuncdn.antdv.com/favicon.ico
+  - name: Vant
+    link: https://vant-ui.github.io
+    desc: 基于 Vue 构建的移动端 UI 组件库
+    image: https://fastly.jsdelivr.net/npm/@vant/assets/logo.png
+- title: CSS 相关
+  links:
+  - name: UnoCSS
+    link: https://unocss.dev
+    desc: 即时按需的原子化 CSS 引擎
+    image: https://unocss.dev/favicon.svg
+  - name: Tailwind CSS
+    link: https://www.tailwindcss.cn
+    desc: Tailwind CSS 是一款以实用工具为主的 CSS 框架，无需离开 HTML 即可快速构建现代网站
+    image: https://www.tailwindcss.cn/favicons/favicon-32x32.png?v=3
+  - name: iCSS
+    link: https://github.com/chokcoco/iCSS
+    desc: 各种 CSS 花式技巧
+    icon: i-carbon-code
+  - name: You-need-to-know-css
+    link: https://lhammer.cn
+    desc: 你需要了解的 CSS 知识汇总
+    image: https://lhammer.cn/css/images/favicon.ico
+  - name: CSS tricks
+    link: https://qishaoxuan.github.io/css_tricks/
+    desc: 常见的css样式技巧汇总
+    image: https://qishaoxuan.github.io/css_tricks/images/favicon.png
+  - name: 纸屑动画
+    link: https://github.com/catdad/canvas-confetti
+    desc: 基于canvas的纸屑动画
+    icon: i-icon-park-outline-blossom
+  - name: Hover Animation
+    link: https://github.com/IanLunn/Hover
+    desc: CSS3 驱动的悬停效果集合，可应用于链接、按钮、徽标、SVG、特色图像等。轻松应用于您自己的元素，修改或只是用于灵感。在 CSS、Sass 和 LESS 中可用。
+    icon: i-fluent-cursor-hover-32-regular
+  - name: 手绘动画
+    link: https://github.com/rough-stuff/rough-notation
+    desc: 在网页上创建手绘批注并为其添加动画效果
+    icon: i-mdi-brush-outline
+  - name: 颜色选择
+    link: https://github.com/casesandberg/react-color
+    desc: 来自 Sketch、Photoshop、Chrome、Github、Twitter 等的颜色选择器
+    icon: i-mdi-palette
+  - name: React Components For Creative Developers
+    link: https://www.reactbits.dev/text-animations/split-text
+    desc: Highly customizable animated components that make your React projects truly stand out
+    icon: i-mdi-text-box-check-outline

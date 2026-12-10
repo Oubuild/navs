@@ -1,0 +1,121 @@
+# Oubuild/navs
+
+[ryanuo.cc](https://ryanuo.cc) 的技术导航站，收录常用开发网站、工具、框架及技术资源。
+
+导航页面原本内嵌在主页仓库里，现已拆分为独立仓库，主页只保留博客/演示等内容。
+
+## 技术栈
+
+- [Vue 3](https://vuejs.org/) + [Vite](https://vite.dev/) + [vite-ssg](https://github.com/antfu/vite-ssg)
+- [UnoCSS](https://unocss.dev/)
+- [Vue Router](https://router.vuejs.org/)
+
+## 数据怎么组织
+
+链接数据全部放在仓库根目录的 `data/` 下，**一个技术栈一个 YAML 文件**：
+
+```
+data/
+├── _index.yaml     # 技术栈清单，列表顺序即页面顺序
+├── common.yaml     # 常用
+├── frontend.yaml   # 前端
+├── rust.yaml       # Rust
+├── library.yaml    # 库
+└── tools.yaml      # 工具
+```
+
+### YAML 结构
+
+```yaml
+title: 前端              # 技术栈标题，显示在顶部导航
+desc: React / Vue / CSS 生态与周边   # 一句话说明，显示在导航下方
+groups:                  # 分类
+  - title: React 生态
+    links:
+      - name: React
+        link: https://zh-hans.react.dev/
+        desc: React 中文翻译文档。
+        icon: i-teenyicons-react-solid   # UnoCSS 图标类名
+        tags: [翻译]                      # 可选角标
+```
+
+链接条目支持的字段：
+
+| 字段 | 必填 | 说明 |
+| --- | --- | --- |
+| `name` | 是 | 站点名称 |
+| `link` | 是 | 站点链接 |
+| `desc` | 否 | 一句话描述，鼠标悬停时展开 |
+| `icon` | 否 | UnoCSS 图标类名，如 `i-material-symbols-code`，图标集见 [Iconify](https://icon-sets.iconify.design/) |
+| `image` | 否 | 站点图标图片地址，可用外链 favicon 或站内路径（如 `/icons/chatgpt.png`） |
+| `tags` | 否 | 角标，如 `推荐` `免费` `弃用` |
+
+`icon` 和 `image` 都可以给，同时给会并排显示。
+
+### 新增一个链接
+
+直接编辑对应技术栈的 YAML 文件即可，例如往 `data/tools.yaml` 里加：
+
+```yaml
+  - title: 我的其它分类
+    links:
+      - name: Example
+        link: https://example.com
+        desc: 例子
+```
+
+### 新增一个技术栈
+
+比如以后想加 C++、嵌入式、Python：
+
+1. 复制一份 `data/tools.yaml` 为 `data/cpp.yaml`，改好 `title` / `desc` / `groups`
+2. 在 `data/_index.yaml` 的 `stacks` 里加一行 `- cpp`
+
+路由、页面和 SSG 预渲染会自动跟上，**不需要改任何代码**。
+
+## 本地开发
+
+```bash
+pnpm install
+pnpm dev        # http://localhost:5173
+```
+
+构建（会为每个技术栈预渲染出独立静态 HTML）：
+
+```bash
+pnpm build      # 产物在 dist/
+pnpm preview
+```
+
+## 部署
+
+### Netlify
+
+仓库已带 `netlify.toml`，Build command 设 `pnpm run build`，Publish directory 设 `dist`。
+
+### Vercel
+
+仓库已带 `vercel.json`，Framework Preset 选 Vite，Build command 设 `pnpm run build`。
+
+### GitHub Pages
+
+仓库已带 `.github/workflows/deploy.yml`，推 main 分支自动构建并发布到 `gh-pages`。
+访问地址为 `https://ryanuo.github.io/navs/`，构建时会自动带上 `/navs/` 子路径前缀。
+
+### 自定义域名
+
+绑域名后，把 `SITE_URL` 环境变量设成你的域名再构建，sitemap 和 robots.txt 会用上它：
+
+```bash
+SITE_URL=https://nav.ryanuo.cc pnpm run build
+```
+
+## 相关仓库
+
+- [ryanuo/ryanuo.cc](https://github.com/ryanuo/ryanuo.cc) — 个人主页（博客 / 演示）
+- [Oubuild/navs](https://github.com/Oubuild/navs) — 本仓库
+
+## 致谢
+
+导航卡片（`src/components/Navs/`）的样式与交互源自 [ryanuo.cc](https://github.com/ryanuo/ryanuo.cc)，
+其站点模板则来自 [antfu/antfu.me](https://github.com/antfu/antfu.me)。

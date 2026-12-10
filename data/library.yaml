@@ -1,0 +1,375 @@
+title: 库
+desc: 各语言通用工具库与框架
+groups:
+- title: 工具集
+  links:
+  - name: Lodash
+    link: https://www.lodashjs.com
+    desc: Lodash 是一个一致性、模块化且高性能的 JavaScript 工具库
+    image: https://www.lodashjs.com/img/favicon.ico
+  - name: Ramda
+    link: https://ramdajs.com
+    desc: 函数式编程实用工具库
+    icon: i-logos-ramda
+  - name: qs
+    link: https://github.com/ljharb/qs
+    desc: 支持嵌套和数组的查询字符串解析器，其 API 对 node.js url 模块的用户来说很熟悉
+    icon: i-carbon-url
+  - name: ahooks
+    link: https://ahooks.js.org
+    desc: 用于 URL 状态管理的 React Hooks
+    image: https://ahooks.js.org/simple-logo.svg
+    tags:
+    - react
+  - name: VueUse
+    link: https://vueuse.org/
+    desc: 收集了基本的Vue组合工具
+    image: https://vueuse.org/favicon.ico
+- title: 时间处理
+  links:
+  - name: Moment.js
+    link: https://momentjs.com
+    desc: 在JavaScript中解析、验证、操作和展示日期
+    image: https://momentjs.com/static/img/moment-favicon.png
+  - name: Day.js
+    link: https://day.js.org
+    desc: 作为 Moment.js 的快速替代方案，仅2kB大小，拥有相同的现代API
+    image: https://dayjs.gitee.io/img/favicon.ico
+- title: 精度处理
+  links:
+  - name: bignumber.js
+    link: https://mikemcl.github.io/bignumber.js/
+  - name: Big.js
+    link: https://mikemcl.github.io/big.js/
+- title: 滚动处理
+  links:
+  - name: better-scroll
+    link: https://better-scroll.github.io/docs/zh-CN/
+    desc: 基于原生滚动事件的滚动处理库
+    image: https://better-scroll.github.io/docs/assets/bs.ico
+  - name: Smooth Scrollbar
+    link: https://github.com/Grsmto/smoothscroll
+    desc: 在现代浏览器中自定义滚动条，提供流畅的滚动体验。
+    icon: i-material-symbols-pan-tool-outline-rounded
+  - name: react-scroll
+    link: https://github.com/fisshy/react-scroll
+    desc: 轻量级的库，用于增强React应用程序中的滚动功能
+    icon: i-material-symbols-light-pan-zoom-rounded
+  - name: React Scroll Parallax
+    link: https://react-scroll-parallax.damnthat.tv/docs/intro
+    desc: React滚动视差效果库
+    image: https://react-scroll-parallax.damnthat.tv/img/favicon.ico
+    tags:
+    - React
+  - name: Lenis
+    link: https://github.com/darkroomengineering/lenis
+    desc: 平滑滚动库
+    icon: i-ri-scroll-to-bottom-line
+- title: 事件处理
+  links:
+  - name: hotkeys-js
+    link: https://github.com/jaywcjlove/hotkeys-js/
+    desc: 一个用于捕获键盘输入的健壮的 Javascript 库
+    icon: i-codicon-record-keys
+- title: 单一组件
+  links:
+  - name: Vue Final Modal
+    link: https://github.com/vue-final/vue-final-modal
+    desc: Vue Final Modal 是一款适用于 Vue 3 的功能强大且体积小巧的模态对话框组件库
+    icon: i-websymbol-popup
+  - name: Floating Vue
+    link: https://github.com/Akryum/floating-vue
+    desc: 轻松实现工具提示与下拉菜单
+    icon: i-material-symbols-houseboat-outline-sharp
+- title: 图片处理
+  links:
+  - name: Medium Zoom
+    link: https://github.com/francoischalifour/medium-zoom
+    desc: 一个类似 Medium 风格的 JavaScript 图片缩放库
+    icon: i-material-symbols-light-zoom-in-map
+  - name: react-image-crop
+    link: https://github.com/pqina/filepond
+    desc: 一个强大的 JavaScript 图片编辑器，可与各种技术栈集成
+    icon: i-material-symbols-file-copy-outline-sharp
+  - name: html2canvas
+    link: https://github.com/niklasvh/html2canvas
+    desc: 使用 JavaScript 进行网页截图
+    icon: i-streamline-interface-page-controller-fit-screen-fit-screen-adjust-display-artboard-frame-corner
+  - name: html-to-image
+    link: https://github.com/bubkoo/html-to-image?tab=readme-ov-file#toPng
+    desc: 通过 HTML5 canvas 和 SVG 将 DOM 节点生成为图像
+    icon: i-material-symbols-screenshot-region-rounded
+  - name: satori
+    link: https://github.com/vercel/satori
+    desc: 用于将 HTML 和 CSS 转换为 SVG 的智能库
+    icon: i-tabler-brand-vercel
+  - name: node-qrcode
+    link: https://github.com/soldair/node-qrcode
+    desc: 适用于 Node.js 的二维码生成器
+    icon: i-tabler-qrcode
+  - name: qrcode.react
+    link: https://github.com/zpao/qrcode.react
+    desc: 适用于 React 的 QRCode 组件
+    icon: i-f7-qrcode
+    tags:
+    - React
+  - name: qrcode-terminal
+    link: https://github.com/gtanner/qrcode-terminal
+    desc: 在终端中生成二维码
+    icon: i-bi-terminal-fill
+  - name: compressorjs
+    link: https://github.com/fengyuanchen/compressorjs
+    desc: 用于压缩图片的 JavaScript 库
+    icon: i-material-symbols-compress
+  - name: imagemin
+    link: https://github.com/imagemin/imagemin
+    desc: 无缝地压缩图片
+    icon: i-ph-image-square-light
+    tags:
+    - 未维护
+- title: 文件处理
+  links:
+  - name: FileSaver
+    link: https://github.com/eligrey/FileSaver.js
+    desc: 一个用于在浏览器中保存文件的 JavaScript 库
+    icon: i-material-symbols-file-download
+  - name: StreamSaver.js
+    link: https://github.com/jimmywarting/StreamSaver.js
+    desc: StreamSaver能够直接将流异步写入文件系统
+    icon: i-ic-sharp-stream
+  - name: sheetjs
+    link: https://github.com/SheetJS/sheetjs
+    desc: SheetJS 电子表格数据工具包
+    icon: i-file-icons-microsoft-excel
+  - name: node-fs-extra
+    link: https://github.com/jprichardson/node-fs-extra
+    desc: 一个 Node.js 的扩展，它为 fs 模块添加了额外的功能
+    icon: i-material-symbols-folder
+    tags:
+    - Node
+  - name: rimraf
+    link: https://github.com/isaacs/rimraf
+    desc: 一个用于删除文件的 Node.js 库
+    icon: i-material-symbols-delete-sweep
+    tags:
+    - Node
+  - name: node-glob
+    link: https://github.com/isaacs/node-glob
+    desc: 一个用于匹配文件路径的 Node.js 库
+    icon: i-material-symbols-find-in-page-outline-sharp
+    tags:
+    - Node
+  - name: node-globby
+    link: https://github.com/sindresorhus/globby
+    desc: Promise API\多种模式\否定模式\扩展目录
+    icon: i-material-symbols-folder-outline
+    tags:
+    - Node
+  - name: copy
+    link: https://github.com/sindresorhus/cpy
+    desc: 一个用于复制文件的 Node.js 库
+    icon: i-ion-copy-outline
+    tags:
+    - Node
+- title: Markdown 解析器
+  links:
+  - name: markdown-it
+    link: https://github.com/markdown-it/markdown-it
+    desc: 一个快速、可扩展且功能强大的 Markdown 解析器
+    icon: i-material-symbols-markdown
+  - name: mermaid
+    link: https://github.com/mermaid-js/mermaid
+    desc: 通过类似于markdown的文本生成流程图或序列图等图表
+    icon: i-solar-diagram-up-bold-duotone
+  - name: slidev
+    link: https://github.com/slidevjs/slidev
+    desc: 一个基于 Vue 的基于 Markdown 的演示文稿生成器
+    icon: i-teenyicons-ppt-outline
+    tags:
+    - Vue
+  - name: mdx-deck
+    link: https://github.com/jxnblk/mdx-deck
+    desc: 一个基于 React 的基于 Markdown 的演示文稿生成器
+    icon: i-bi-filetype-mdx
+    tags:
+    - React
+  - name: react-markdown
+    link: https://github.com/remarkjs/react-markdown
+    desc: 适用于React的Markdown组件
+    icon: i-material-symbols-light-markdown-paste-rounded
+    tags:
+    - React
+- title: 代码高亮
+  links:
+  - name: shiki
+    link: https://github.com/shikijs/shiki
+    desc: 一个轻量、可扩展的语法高亮库
+    icon: i-material-symbols-code
+  - name: prismjs
+    link: https://github.com/PrismJS/prism
+    desc: 一个轻量、可扩展的语法高亮库
+    icon: i-material-symbols-code
+  - name: highlight.js
+    link: https://github.com/highlightjs/highlight.js
+    desc: JavaScript 语法高亮器，具备自动识别语言功能且无任何依赖项。
+    icon: i-material-symbols-code
+  - name: react-highlighter
+    link: https://github.com/react-syntax-highlighter/react-syntax-highlighter
+    desc: 通过内联样式使用 Prismjs 或 Highlightjs AST 为 react 提供语法高亮组件。
+    icon: i-material-symbols-code
+    tags:
+    - React
+- title: 轮播
+  links:
+  - name: swiper
+    link: https://github.com/nolimits4web/swiper
+    desc: 一个强大的基于 JavaScript 的滑动/滚动插件
+    icon: i-material-symbols-image
+- title: 表单处理
+  links:
+  - name: formik
+    link: https://github.com/jaredpalmer/formik
+    desc: 一个用于处理表单的 React 库
+    icon: i-mdi-form-dropdown
+  - name: react-hook-form
+    link: https://github.com/react-hook-form/react-hook-form
+    desc: 用于表单状态管理和验证的 React Hooks （Web + React Native）
+    icon: i-mdi-form-dropdown
+  - name: formily
+    link: https://github.com/alibaba/formily
+    desc: 一个强大的表单处理库
+    icon: i-mdi-form-dropdown
+- title: 表格
+  links:
+  - name: ag-grid
+    link: https://github.com/ag-grid/ag-grid
+    desc: 用于构建企业应用程序的最佳 JavaScript 数据表。支持 React / Angular / Vue / Plain JavaScript。
+    icon: i-mdi-table
+- title: 拖拽
+  links:
+  - name: Sortable
+    link: https://github.com/SortableJS/Sortable
+    desc: 适用于现代浏览器和触摸设备的可重新排序的拖放列表。不需要 jQuery 或框架。
+    icon: i-mdi-drag-horizontal
+  - name: dnd-kit
+    link: https://github.com/clauderic/dnd-kit
+    desc: 现代、轻量级、高性能、可访问和可扩展的 React 拖放工具包。
+    icon: i-ant-design-drag-outlined
+    tags:
+    - React
+  - name: vue-draggable-plus
+    link: https://github.com/Alfred-Skyblue/vue-draggable-plus
+    desc: 支持 Vue 3 和 Vue 2 的通用拖放组件
+    icon: i-fluent-drag-24-regular
+    tags:
+    - Vue
+- title: 用户体验
+  links:
+  - name: react-joyride
+    link: https://github.com/gilbarbara/react-joyride
+    desc: 在应用中创建导览
+    icon: i-ph-arrows-in-cardinal-fill
+    tags:
+    - React
+  - name: vue-tour
+    link: https://github.com/pulsardev/vue-tour
+    desc: 为 Vue 应用程序创建教程
+    icon: i-mdi-led-outline
+    tags:
+    - Vue
+  - name: shepherd
+    link: https://github.com/shepherd-pro/shepherd
+    desc: 一个简单易用的用户引导库
+    icon: i-mdi-lightbulb-on-outline
+  - name: intro.js
+    link: https://github.com/usablica/intro.js
+    desc: 轻量级、用户友好的入职旅游库
+    icon: i-material-symbols-arrows-more-down
+  - name: driver.js
+    link: https://github.com/kamranahmedse/driver.js
+    desc: 一个轻量级、无依赖性的普通 JavaScript 引擎，可将用户的注意力集中在整个页面上
+    icon: i-ph-arrows-out-line-horizontal-thin
+  - name: clipboard.js
+    link: https://github.com/zenorocha/clipboard.js
+    desc: 一个简单、可扩展的 JavaScript 复制到剪贴板库
+    icon: i-mynaui-copy
+  - name: copy-to-clipboard
+    link: https://github.com/sudodoki/copy-to-clipboard
+    desc: 一个简单、可扩展的 JavaScript 复制到剪贴板库
+    icon: i-mdi-clipboard-outline
+  - name: screenfull
+    link: https://github.com/sindresorhus/screenfull
+    desc: 用于跨浏览器使用 JavaScript 全屏 API 的简单包装器
+    icon: i-material-symbols-screen-search-desktop-outline
+  - name: nprogress
+    link: https://github.com/rstacruz/nprogress
+    desc: 一个简单的进度条，用于在页面顶部显示进度。
+    icon: i-mingcute-loading-3-fill
+- title: 评论系统
+  links:
+  - name: valine
+    link: https://github.com/xCss/Valine
+    desc: 一个快速、简单和强大的评论系统。
+    icon: i-mdi-comment-text-multiple-outline
+  - name: giscus
+    link: https://github.com/giscus/giscus
+    desc: 由 GitHub Discussions 提供支持的评论系统。
+    icon: i-iconamoon-comment-dots-thin
+  - name: gitalk
+    link: https://github.com/gitalk/gitalk
+    desc: Gitalk 是一个基于 Github Issue 和 Preact 的现代评论组件。
+    icon: i-mdi-comment-text-multiple-outline
+  - name: waline
+    link: https://github.com/walinejs/waline
+    desc: 简单、安全的评论系统
+    icon: i-uil-comment-info
+  - name: twikoo
+    link: https://github.com/twikoojs/twikoo
+    desc: 一个简洁、安全、免费的静态网站评论系统
+    icon: i-mdi-comment-quote-outline
+- title: 编译构建打包
+  links:
+  - name: esno
+    link: https://github.com/antfu/esno
+    desc: Node.js运行时增强了 esbuild，用于加载 TypeScript 和 ESM
+    icon: i-arcticons-esp
+  - name: vite
+    link: https://github.com/vitejs/vite
+    desc: 一个现代的前端构建工具，专注于开发速度和开发体验。
+    icon: i-file-icons-vite
+  - name: rollup
+    link: https://github.com/rollup/rollup
+    desc: 下一代 ES 模块捆绑器
+    icon: i-teenyicons-rollupjs-outline
+  - name: turbo
+    link: https://github.com/vercel/turbo
+    desc: 增量打包器和构建系统，针对 JavaScript 和 TypeScript 进行了优化，用 Rust 编写，包括 Turbopack 和 Turborepo。
+    icon: i-simple-icons-turborepo
+  - name: webpackjs
+    link: https://www.webpackjs.com/
+    desc: 用于构建 JavaScript 应用程序的模块化打包器和构建工具。
+    icon: i-cib-webpack
+  - name: babeljs
+    link: https://www.babeljs.cn/
+    desc: 用于将 ES6 代码转换为浏览器可理解的代码。
+    icon: i-nonicons-babel-16
+  - name: esbuild
+    link: https://esbuild.github.io/
+    desc: 一个 JavaScript 代码构建工具和模块打包器。
+    icon: i-simple-icons-esbuild
+  - name: swc
+    link: https://swc.rs/
+    desc: SWC 是一个可扩展的基于 Rust 的平台，适用于下一代快速开发人员工具。
+    icon: i-simple-icons-swc
+  - name: tsup
+    link: https://github.com/egoist/tsup
+    desc: 捆绑 TypeScript 库的最简单、最快捷的方法。
+    icon: i-material-symbols-tsv-outline
+  - name: unbuild
+    link: https://github.com/unjs/unbuild
+    desc: 统一的 javascript 构建系统
+    icon: i-material-symbols-build-outline-sharp
+  - name: unplugin
+    link: https://github.com/unjs/unplugin
+    desc: 适用于 Vite、Rollup、Webpack、esbuild、rolldown 等的统一插件系统
+    icon: i-clarity-plugin-outline-badged

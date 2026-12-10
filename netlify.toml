@@ -1,0 +1,14 @@
+[build]
+publish = "dist"
+command = "pnpm run build"
+
+[build.environment]
+NODE_VERSION = "20"
+NODE_OPTIONS = "--max_old_space_size=4096"
+
+# vite-ssg 已为每个技术栈预渲染出 <stack>/index.html，
+# 这里的兜底规则只在直接访问静态文件不存在时才生效
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200

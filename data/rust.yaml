@@ -1,0 +1,9 @@
+title: Rust
+desc: Rust 生态
+groups:
+- title: Rust
+  links:
+  - name: Rust包
+    link: https://crates.io/
+    desc: Rust community’s crate registry.
+    image: https://crates.io/favicon.ico

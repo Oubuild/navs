@@ -1,10 +1,10 @@
 // 生成 sitemap.xml 和 robots.txt
-// 域名通过 SITE_URL 环境变量指定，默认 nav.ryanuo.cc
+// 域名通过 SITE_URL 环境变量指定，默认与 GitHub Pages 实际地址一致
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { parse } from 'yaml'
 
-const SITE_URL = (process.env.SITE_URL || 'https://nav.ryanuo.cc').replace(/\/$/, '')
+const SITE_URL = (process.env.SITE_URL || 'https://oubuild.github.io/navs').replace(/\/$/, '')
 const DIST = resolve(process.cwd(), 'dist')
 
 const { stacks } = parse(readFileSync(resolve(process.cwd(), 'data/_index.yaml'), 'utf-8'))

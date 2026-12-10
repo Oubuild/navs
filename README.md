@@ -89,25 +89,33 @@ pnpm preview
 
 ## 部署
 
+线上地址：**<https://navs.ryanuo.cc/>**（Vercel 托管，绑定自定义域名）。
+
+仓库内已经带了 `vercel.json`（`cleanUrls` + SPA fallback）、`netlify.toml` 和 GitHub Pages
+的 workflow，三种方式都能用，推送 main 分支后由对应平台自动构建。
+
+### Vercel（当前线上）
+
+Framework Preset 选 Vite，Build command 设 `pnpm run build`，Output Directory 设 `dist`。
+仓库已带 `vercel.json`，`cleanUrls` 打开后 `/common` 这类地址不会多一次 301。
+
 ### Netlify
 
-仓库已带 `netlify.toml`，Build command 设 `pnpm run build`，Publish directory 设 `dist`。
-
-### Vercel
-
-仓库已带 `vercel.json`，Framework Preset 选 Vite，Build command 设 `pnpm run build`。
+Build command 设 `pnpm run build`，Publish directory 设 `dist`。仓库已带 `netlify.toml`。
 
 ### GitHub Pages
 
 仓库已带 `.github/workflows/deploy.yml`，推 main 分支自动构建并发布到 `gh-pages`。
-访问地址为 `https://ryanuo.github.io/navs/`，构建时会自动带上 `/navs/` 子路径前缀。
+访问地址为 `https://oubuild.github.io/navs/`，构建时会自动带上 `/navs/` 子路径前缀。
+这个镜像**不是**SEO 主域名，所有页面的 canonical 都指向 `navs.ryanuo.cc`，不会被重复收录。
 
-### 自定义域名
+### 站点地址（SITE_URL）
 
-绑域名后，把 `SITE_URL` 环境变量设成你的域名再构建，sitemap 和 robots.txt 会用上它：
+canonical、og:url、sitemap.xml、robots.txt 里的绝对地址都来自 `SITE_URL`，
+默认已是 `https://navs.ryanuo.cc`。换域名时在构建时覆盖即可：
 
 ```bash
-SITE_URL=https://nav.ryanuo.cc pnpm run build
+SITE_URL=https://example.com pnpm run build
 ```
 
 ## 相关仓库

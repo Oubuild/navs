@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { parse } from 'yaml'
 
-const SITE_URL = (process.env.SITE_URL || 'https://oubuild.github.io/navs').replace(/\/$/, '')
+const SITE_URL = (process.env.SITE_URL || 'https://navs.ryanuo.cc').replace(/\/$/, '')
 const DIST = resolve(process.cwd(), 'dist')
 
 const { stacks } = parse(readFileSync(resolve(process.cwd(), 'data/_index.yaml'), 'utf-8'))

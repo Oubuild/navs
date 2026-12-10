@@ -15,6 +15,11 @@ export default defineConfig({
   // GitHub Pages 部署在 /navs/ 子路径下时，由 APP_BASE_PATH 指定
   base: process.env.APP_BASE_PATH || '/',
 
+  // 站点绝对地址，canonical / og:url / sitemap 都用它，部署时可用 SITE_URL 覆盖
+  define: {
+    __SITE_URL__: JSON.stringify((process.env.SITE_URL || 'https://navs.ryanuo.cc').replace(/\/$/, '')),
+  },
+
   resolve: {
     alias: [{ find: '~/', replacement: `${fileURLToPath(new URL('./src', import.meta.url))}/` }],
   },

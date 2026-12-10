@@ -45,7 +45,7 @@ jobs:
           # 仓库名作为子路径：https://ryanuo.github.io/navs/
           APP_BASE_PATH: /${{ github.event.repository.name }}/
           # sitemap/robots 里用的站点地址，必须与实际部署地址一致，否则搜索引擎收录的是死链
-          SITE_URL: https://oubuild.github.io/${{ github.event.repository.name }}
+          SITE_URL: https://navs.ryanuo.cc
         run: pnpm install && pnpm run build
 
       - name: Deploy to GitHub Pages

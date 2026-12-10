@@ -19,6 +19,9 @@ data/
 ├── _index.yaml     # 技术栈清单，列表顺序即页面顺序
 ├── common.yaml     # 常用
 ├── frontend.yaml   # 前端
+├── cpp.yaml        # C++
+├── embedded.yaml   # 嵌入式
+├── python.yaml     # Python
 ├── rust.yaml       # Rust
 ├── library.yaml    # 库
 └── tools.yaml      # 工具
@@ -66,12 +69,17 @@ groups:                  # 分类
 
 ### 新增一个技术栈
 
-比如以后想加 C++、嵌入式、Python：
+再加一个（比如 Go）：
 
-1. 复制一份 `data/tools.yaml` 为 `data/cpp.yaml`，改好 `title` / `desc` / `groups`
-2. 在 `data/_index.yaml` 的 `stacks` 里加一行 `- cpp`
+1. 复制一份 `data/tools.yaml` 为 `data/go.yaml`，改好 `title` / `desc` / `groups`
+2. 在 `data/_index.yaml` 的 `stacks` 里加一行 `- go`
 
 路由、页面和 SSG 预渲染会自动跟上，**不需要改任何代码**。
+
+### 页面结构
+
+每个技术栈页从上到下是三块：顶部的技术栈切换（胶囊按钮）、一句话描述、
+以及当前技术栈的分类跳转。点分类跳转直接锚点到对应分组。
 
 ## 本地开发
 

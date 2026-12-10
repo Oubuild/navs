@@ -1,0 +1,113 @@
+title: C++
+desc: C++ 标准库、模板、CMake 与生态工具
+groups:
+- title: 标准与规范
+  links:
+  - name: cppreference
+    link: https://en.cppreference.com/w/
+    desc: C++ 语言与标准库最全面的在线参考，查 API 和编译器支持情况。
+    icon: i-tabler-brand-cpp
+  - name: C++ 委员会
+    link: https://isocpp.org/
+    desc: ISO C++ 委员会官网，能看到标准动态、会议纪要与工作组进展。
+    icon: i-mdi-language-cpp
+  - name: C++ Core Guidelines
+    link: https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines
+    desc: Stroustrup 主导的 C++ 编码准则，纠正常见的错误写法。
+    icon: i-heroicons-code-bracket
+  - name: 标准草案
+    link: https://eel.is/c++draft/
+    desc: 正在制定的 C++ 标准草案，可逐条在线阅读。
+    icon: i-tabler-file-code
+  - name: cplusplus.com
+    link: https://www.cplusplus.com/
+    desc: 标准库索引，以及各编译器对特性的支持情况对照。
+    icon: i-simple-icons-cplusplus
+- title: 编译器与工具链
+  links:
+  - name: Compiler Explorer
+    link: https://godbolt.org/
+    desc: 在线编译并对比多个编译器生成的汇编代码。
+    icon: i-simple-icons-compilerexplorer
+  - name: GCC
+    link: https://gcc.gnu.org/
+    desc: GNU 编译器套件官网，含在线手册与各平台构建包。
+    image: https://gcc.gnu.org/favicon.ico
+  - name: Clang
+    link: https://clang.llvm.org/
+    desc: LLVM 的 C/C++ 编译器，静态分析与诊断能力很强。
+    image: https://clang.llvm.org/favicon.ico
+  - name: LLVM
+    link: https://llvm.org/
+    desc: 模块化、可复用的编译器与工具链基础设施。
+    image: https://llvm.org/favicon.ico
+  - name: MSVC 文档
+    link: https://learn.microsoft.com/en-us/cpp/
+    desc: Microsoft C/C++ 官方文档，含 MSVC 与 Windows API。
+    icon: i-simple-icons-visualstudio
+- title: 构建系统
+  links:
+  - name: CMake
+    link: https://cmake.org/
+    desc: 跨平台构建系统生成器，生态里最通用的选择。
+    image: https://cmake.org/favicon.ico
+  - name: CMake 教程
+    link: https://cmake.org/cmake/help/latest/guide/tutorial/
+    desc: 官方入门教程，从最小工程讲到大型项目的目录组织。
+    icon: i-tabler-book
+  - name: vcpkg
+    link: https://vcpkg.io/
+    desc: 微软开源的 C++ 包管理器，附带端口与依赖管理。
+    icon: i-tabler-package-import
+  - name: Conan
+    link: https://conan.io/
+    desc: 通用 C/C++ 包管理器，支持多平台与二进制包分发。
+    icon: i-simple-icons-conan
+  - name: Meson
+    link: https://mesonbuild.com/
+    desc: 语法现代、构建速度快的构建系统。
+    icon: i-tabler-hammer
+  - name: Ninja
+    link: https://ninja-build.org/
+    desc: 极简的构建执行器，常与 CMake、Meson 搭配使用。
+    icon: i-tabler-settings
+- title: 常用库
+  links:
+  - name: Boost
+    link: https://www.boost.org/
+    desc: 泛型 C++ 库大集合，涵盖容器、算法、网络与文件系统。
+    icon: i-simple-icons-boost
+  - name: Eigen
+    link: https://eigen.tuxfamily.org/
+    desc: 头文件-only 的线性代数库，矩阵运算性能优秀。
+    icon: i-tabler-vector
+  - name: Qt
+    link: https://www.qt.io/
+    desc: 跨平台 C++ GUI 与应用框架，Qt 6 已完全开源。
+    image: https://www.qt.io/favicon.ico
+  - name: fmt
+    link: https://fmt.dev/
+    desc: 现代化的 C++ 字符串格式化库，推荐替代 printf。
+    icon: i-tabler-code
+  - name: spdlog
+    link: https://github.com/gabime/spdlog
+    desc: 基于 fmt 的高性能日志库，编译期开销极小。
+    icon: i-tabler-terminal-2
+  - name: nlohmann/json
+    link: https://github.com/nlohmann/json
+    desc: 通用 JSON 解析与序列化库，仅头文件即可使用。
+    icon: i-tabler-code-plus
+- title: 测试
+  links:
+  - name: GoogleTest
+    link: https://google.github.io/googletest/
+    desc: Google 出品的 C++ 单元测试框架，配套 GoogleMock。
+    icon: i-tabler-flask
+  - name: Catch2
+    link: https://github.com/catchorg/Catch2
+    desc: 轻量的 C++ 测试框架，支持 BDD 风格断言。
+    icon: i-tabler-check
+  - name: Google Benchmark
+    link: https://github.com/google/benchmark
+    desc: 微基准测试框架，用来量化函数与算法的性能。
+    icon: i-tabler-chart-line

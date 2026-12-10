@@ -1,6 +1,9 @@
 stacks:
 - common
 - frontend
+- cpp
+- embedded
+- python
 - rust
 - library
 - tools

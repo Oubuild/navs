@@ -1,0 +1,113 @@
+title: Python
+desc: Python 生态、包管理与常用库
+groups:
+- title: 官网与文档
+  links:
+  - name: Python 官网
+    link: https://www.python.org/
+    desc: Python 官方站点，下载、版本发布与社区入口。
+    image: https://www.python.org/static/favicon.ico
+  - name: 官方文档
+    link: https://docs.python.org/3/
+    desc: 标准库与语言参考，内容最全的 Python 文档。
+    icon: i-simple-icons-python
+  - name: 中文文档
+    link: https://docs.python.org/zh-cn/3/
+    desc: 官方文档的简体中文翻译版。
+    icon: i-simple-icons-python
+  - name: PEP 索引
+    link: https://peps.python.org/
+    desc: Python 增强提案，看新特性怎么设计出来的。
+    icon: i-tabler-file-code
+  - name: 官方教程
+    link: https://docs.python.org/3/tutorial/
+    desc: 从零开始的 Python 入门教程，配有可交互的示例。
+    icon: i-tabler-book
+- title: 包管理与环境
+  links:
+  - name: PyPI
+    link: https://pypi.org/
+    desc: Python 官方包索引，几乎所有第三方库都在这里。
+    icon: i-simple-icons-pypi
+  - name: pip
+    link: https://pip.pypa.io/
+    desc: Python 官方包安装器，文档与依赖解析说明齐全。
+    icon: i-tabler-package-import
+  - name: uv
+    link: https://docs.astral.sh/uv/
+    desc: Rust 写的新一代包与环境管理器，速度非常快。
+    icon: i-simple-icons-uv
+  - name: Poetry
+    link: https://python-poetry.org/
+    desc: 依赖管理与打包工具，项目级依赖声明很顺手。
+    icon: i-simple-icons-poetry
+  - name: Anaconda
+    link: https://www.anaconda.com/
+    desc: 数据科学向的 Python 发行版，预置大量科学计算库。
+    icon: i-simple-icons-anaconda
+- title: Web 框架
+  links:
+  - name: Django
+    link: https://www.djangoproject.com/
+    desc: 功能齐全的全栈 Web 框架，自带 ORM 与后台。
+    image: https://www.djangoproject.com/favicon.ico
+  - name: Flask
+    link: https://flask.palletsprojects.com/
+    desc: 轻量级微框架，自由度高，适合写小服务。
+    icon: i-simple-icons-flask
+  - name: FastAPI
+    link: https://fastapi.tiangolo.com/
+    desc: 现代异步 Web 框架，自动生成 OpenAPI 文档。
+    image: https://fastapi.tiangolo.com/img/favicon.png
+  - name: Tornado
+    link: https://www.tornadoweb.org/
+    desc: 异步网络框架，长连接与 WebSocket 场景常用。
+    icon: i-tabler-terminal-2
+  - name: Pydantic
+    link: https://pydantic.dev/
+    desc: 数据校验库，靠类型注解自动做校验与序列化。
+    icon: i-tabler-check
+  - name: Streamlit
+    link: https://docs.streamlit.io/
+    desc: 纯 Python 快速搭数据应用和可视化看板。
+    icon: i-tabler-chart-line
+- title: 数据与科学
+  links:
+  - name: NumPy
+    link: https://numpy.org/
+    desc: Python 数值计算的基础库，多维数组运算的核心。
+    icon: i-simple-icons-numpy
+  - name: pandas
+    link: https://pandas.pydata.org/
+    desc: 数据处理与分析的事实标准，DataFrame 生态成熟。
+    icon: i-simple-icons-pandas
+  - name: Matplotlib
+    link: https://matplotlib.org/
+    desc: 最通用的 Python 绘图库，类 MATLAB 风格。
+    image: https://matplotlib.org/_static/favicon.ico
+  - name: PyTorch
+    link: https://pytorch.org/
+    desc: 深度学习框架，动态图设计，上手门槛低。
+    image: https://pytorch.org/favicon.ico
+  - name: Jupyter
+    link: https://jupyter.org/
+    desc: 交互式笔记本环境，数据探索与教学演示常用。
+    image: https://jupyter.org/favicon.ico
+- title: 工具与工程化
+  links:
+  - name: pytest
+    link: https://docs.pytest.org/
+    desc: Python 主流测试框架，插件生态非常丰富。
+    icon: i-simple-icons-pytest
+  - name: Ruff
+    link: https://docs.astral.sh/ruff/
+    desc: Rust 实现的 linter 与格式化工具，替代 flake8 加 black。
+    icon: i-simple-icons-ruff
+  - name: mypy
+    link: https://mypy-lang.org/
+    desc: 静态类型检查器，靠类型注解提前发现错误。
+    icon: i-tabler-check
+  - name: Sphinx
+    link: https://www.sphinx-doc.org/
+    desc: 文档生成工具，写 Python 项目文档的标准方案。
+    icon: i-simple-icons-sphinx

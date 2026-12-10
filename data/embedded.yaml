@@ -1,0 +1,113 @@
+title: 嵌入式
+desc: 单片机、RTOS、硬件文档与调试工具
+groups:
+- title: 芯片与厂商
+  links:
+  - name: ST Microelectronics
+    link: https://www.st.com/
+    desc: STM32 与各类传感器的官方站点，产品手册最全。
+    icon: i-simple-icons-stmicroelectronics
+  - name: STM32CubeMX
+    link: https://www.st.com/en/development-tools/stm32cubemx.html
+    desc: 图形化配置外设并生成初始化代码与 CubeIDE 工程。
+    icon: i-tabler-settings
+  - name: Espressif 乐鑫
+    link: https://www.espressif.com/
+    desc: ESP32 系列原厂官网，Wi-Fi 与蓝牙 SoC 方案。
+    icon: i-simple-icons-espressif
+  - name: TI 德州仪器
+    link: https://www.ti.com/
+    desc: 模拟与嵌入式处理器厂商，资料下载需要注册账号。
+    image: https://www.ti.com/favicon.ico
+  - name: Raspberry Pi
+    link: https://www.raspberrypi.com/
+    desc: 单板计算机与树莓派 Pico 系列官方文档。
+    image: https://www.raspberrypi.com/favicon.ico
+  - name: Arm
+    link: https://www.arm.com/
+    desc: ARM 架构与 Cortex-M 内核官方资料与授权说明。
+    icon: i-simple-icons-arm
+- title: 操作系统与固件
+  links:
+  - name: FreeRTOS
+    link: https://www.freertos.org/
+    desc: 轻量级实时内核，资源占用小，嵌入式最常见的 RTOS。
+    icon: i-tabler-cpu
+  - name: Zephyr
+    link: https://www.zephyrproject.org/
+    desc: 面向物联网的现代开源 RTOS，Nordic、Intel 等深度参与。
+    image: https://www.zephyrproject.org/favicon.ico
+  - name: ThreadX
+    link: https://github.com/azure-rtos/threadx
+    desc: Azure RTOS 的实时内核，生态完整、已开源。
+    icon: i-simple-icons-microsoftazure
+  - name: MicroPython
+    link: https://micropython.org/
+    desc: 跑在 MCU 上的 Python 解释器，脚本化开发很省事。
+    icon: i-simple-icons-python
+- title: 工具链与调试
+  links:
+  - name: PlatformIO
+    link: https://platformio.org/
+    desc: 跨平台嵌入式开发 IDE，统一管理工具链与依赖。
+    image: https://platformio.org/favicon.ico
+  - name: Keil MDK
+    link: https://www.keil.com/
+    desc: Arm 官方 IDE 与调试器，支持 Cortex-M 全系。
+    icon: i-tabler-tool
+  - name: OpenOCD
+    link: https://openocd.org/
+    desc: 开源 JTAG 调试器，支持大量调试探针与目标芯片。
+    icon: i-mdi-usb-port
+  - name: SEGGER J-Link
+    link: https://www.segger.com/products/debug-probes/j-link/
+    desc: 商业级调试探针，附带免费的教育版。
+    icon: i-mdi-usb-flash-drive
+  - name: GDB
+    link: https://www.gnu.org/software/gdb/
+    desc: 通用调试器，配合 OpenOCD 可以调试嵌入式固件。
+    icon: i-mdi-debug-step-over
+  - name: Arduino
+    link: https://www.arduino.cc/
+    desc: 开源硬件平台，入门与快速原型开发最友好。
+    icon: i-simple-icons-arduino
+- title: EDA 与元件
+  links:
+  - name: KiCad
+    link: https://www.kicad.org/
+    desc: 开源 EDA 工具，覆盖原理图、PCB 布线与 3D 预览。
+    image: https://www.kicad.org/favicon.ico
+  - name: 立创 EDA
+    link: https://pro.easyeda.com/
+    desc: 在线 EDA 与元件库，立创商城器件可直接关联。
+    icon: i-tabler-code
+  - name: 立创商城
+    link: https://www.lcsc.com/
+    desc: 电子元器件在线商城，国内现货交期短。
+    icon: i-tabler-shopping-cart
+  - name: Digi-Key
+    link: https://www.digikey.cn/
+    desc: 全球元器件分销商，型号库存与价格数据权威。
+    icon: i-tabler-truck-delivery
+- title: 协议与调试工具
+  links:
+  - name: Modbus
+    link: https://modbus.org/
+    desc: Modbus 协议组织官网，串口与 TCP 报文规范可查。
+    icon: i-tabler-arrows-exchange
+  - name: MQTT
+    link: https://mqtt.org/
+    desc: 轻量级发布订阅消息协议，物联网场景最常用。
+    icon: i-simple-icons-mqtt
+  - name: MQTT X
+    link: https://mqttx.app/
+    desc: MQTT 桌面客户端，调试订阅发布很方便。
+    icon: i-tabler-brand-telegram
+  - name: Wireshark
+    link: https://www.wireshark.org/
+    desc: 协议抓包分析神器，排查通信问题必备。
+    icon: i-tabler-activity
+  - name: sigrok
+    link: https://sigrok.org/
+    desc: 开源逻辑分析仪软件，配合廉价硬件抓取总线波形。
+    icon: i-tabler-chart-line

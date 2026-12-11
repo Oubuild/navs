@@ -1,5 +1,24 @@
 <script setup lang="ts">
+import { useHead } from '@unhead/vue'
 import NavBar from '~/components/Headers/NavBar.vue'
+
+// 全站分享元数据（OG / Twitter Card）；图片为 1200x630 站点分享图
+useHead({
+  meta: [
+    { property: 'og:type', content: 'website' },
+    { property: 'og:title', content: 'RYANUO 导航' },
+    { property: 'og:description', content: 'RYANUO 的技术导航，收录常用开发网站、工具、框架及技术资源，持续更新中。' },
+    { property: 'og:url', content: 'https://navs.ryanuo.cc/' },
+    { property: 'og:image', content: 'https://navs.ryanuo.cc/og-image.png' },
+    { property: 'og:image:width', content: '1200' },
+    { property: 'og:image:height', content: '630' },
+    { property: 'og:image:alt', content: 'RYANUO 导航 - 常用开发网站与工具资源' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'twitter:title', content: 'RYANUO 导航' },
+    { name: 'twitter:description', content: 'RYANUO 的技术导航，收录常用开发网站、工具、框架及技术资源，持续更新中。' },
+    { name: 'twitter:image', content: 'https://navs.ryanuo.cc/og-image.png' },
+  ],
+})
 </script>
 
 <template>

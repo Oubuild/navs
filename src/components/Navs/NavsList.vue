@@ -7,13 +7,18 @@ import { computed } from 'vue'
 import { slug } from '~/utils'
 import NavItem from '~/components/Navs/NavItem.vue'
 
-const props = defineProps<{ groups: NavGroup[] }>()
+const props = withDefaults(defineProps<{
+  groups: NavGroup[]
+  showRecent?: boolean
+}>(), {
+  showRecent: true,
+})
 
 // 最近访问过的站点存在 localStorage，刷新后依然排在最前面
 const usedNavs = useStorage<NavLink[]>('used-navs', [])
 
 const pros = computed<NavGroup[]>(() => {
-  if (usedNavs.value.length === 0)
+  if (usedNavs.value.length === 0 || !props.showRecent)
     return props.groups
 
   return [
@@ -48,49 +53,44 @@ function handleNav(link: NavLink) {
 </script>
 
 <template>
-  <div class="mx-auto max-w-300 at-lg:max-w-212">
-    <div
+  <div class="nav-list">
+    <section
       v-for="(group, cidx) in pros"
       :key="slug(group.title)"
       slide-enter
       :style="{ '--enter-stage': cidx + 1 }"
-      class="mb-6"
+      :class="showRecent && group.title === '最近使用' ? 'mb-12' : 'mb-5 last:mb-0'"
     >
-      <h4 :id="slug(group.title)" class="mb-2 scroll-mt-4 text-[1rem] font-bold op75">
+      <h3 :id="slug(group.title)" class="mb-3 scroll-mt-4 text-sm font-semibold text-gray-600 dark:text-gray-400">
         {{ group.title }}
-      </h4>
-      <ul class="flex flex-wrap list-disc list-inside items-start gap-x-4">
+      </h3>
+      <ul class="card-grid">
         <li
           v-for="link in group.links"
           :key="link.name"
-          class="mb-2 w-17/36 list-none md:w-68"
+          class="min-w-0 list-none"
           @click="() => handleNav(link)"
         >
           <NavItem :project="link" />
         </li>
       </ul>
-    </div>
-    <div>
-      <hr>
-      <div class="slide-enter font-size-3.6 animate-delay-800!">
-        如果你有想收录的站点，欢迎提
-        <a
-          class="border-b border-slate-300"
-          href="https://github.com/Oubuild/navs/issues/new"
-          target="_blank"
-        >
-          <i i-codicon-issues align-mid text-xs />issue。</a>
-      </div>
-    </div>
+    </section>
   </div>
 </template>
 
 <style scoped>
-hr {
-  border-color: rgba(125, 125, 125, 0.3);
-  margin-top: 3em;
-  margin-bottom: 3em;
-  width: 50px;
-  margin: 2em auto;
+.nav-list {
+  padding: 0;
 }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 208px), 1fr));
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
 </style>

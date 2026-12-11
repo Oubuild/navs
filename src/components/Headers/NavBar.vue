@@ -4,6 +4,7 @@ import { computed } from 'vue'
 
 import Logo from '~/components/Logo.vue'
 import ToggleTheme from '~/components/Headers/ToggleTheme.vue'
+import NavSearch from '~/components/Headers/NavSearch.vue'
 
 const { y: scroll } = useWindowScroll()
 // 计算属性 - buttonClass
@@ -34,11 +35,12 @@ function toTop() {
     <nav class="nav">
       <div class="spacer" />
       <div class="right" print:op0>
-        <a href="https://ryanuo.cc" target="_blank" title="主页">
-          <span class="lt-md:hidden">主页</span>
-          <div i-material-symbols-home-outline class="md:hidden" />
+        <a href="https://ryanuo.cc" target="_blank" rel="noopener noreferrer" title="RYANUO">
+          <span class="sr-only">RYANUO</span>
+          <div i-material-symbols-home-outline aria-hidden="true" />
         </a>
-        <a href="https://github.com/Oubuild/navs" target="_blank" title="GitHub">
+        <NavSearch />
+        <a href="https://github.com/Oubuild/navs" target="_blank" rel="noopener noreferrer" title="GitHub">
           <div i-uil-github-alt cursor-pointer />
         </a>
         <ToggleTheme />

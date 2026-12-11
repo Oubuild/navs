@@ -28,6 +28,7 @@ export const stacks: NavStack[] = (index.stacks as string[]).map((id) => {
     title: file.title,
     desc: file.desc ?? '',
     groups: file.groups ?? [],
+    sections: file.sections ?? [],
   }
 })
 

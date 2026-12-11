@@ -1,32 +1,19 @@
 <script setup lang="ts">
-import { ref } from 'vue'
-
-interface Project {
-  desc: string
-  name: string
-  link: string
-  icon: string
-  image: string
-  tags: string[]
-}
+import type { NavLink } from '~/types'
+import { ref, watch } from 'vue'
 
 const props = defineProps<{
-  project: Project
+  project: NavLink
 }>()
-const errorImage
-  = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiNjY2NjY2MiIGQ9Ik0yMiAyMC43TDMuMyAyTDIgMy4zbDEgMVYxOWMwIDEuMS45IDIgMiAyaDE0LjdsMSAxek01IDE5VjYuM2w3LjYgNy42bC0xLjUgMS45TDkgMTMuMUw2IDE3aDkuN2wyIDJ6TTguOCA1bC0yLTJIMTljMS4xIDAgMiAuOSAyIDJ2MTIuMmwtMi0yVjV6Ii8+PC9zdmc+'
-const loadingImage
-  = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjY2NjYyIgc3Ryb2tlLWRhc2hhcnJheT0iMTUiIHN0cm9rZS1kYXNob2Zmc2V0PSIxNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjIiIGQ9Ik0xMiAzQzE2Ljk3MDYgMyAyMSA3LjAyOTQ0IDIxIDEyIj48YW5pbWF0ZSBmaWxsPSJmcmVlemUiIGF0dHJpYnV0ZU5hbWU9InN0cm9rZS1kYXNob2Zmc2V0IiBkdXI9IjAuM3MiIHZhbHVlcz0iMTU7MCIvPjxhbmltYXRlVHJhbnNmb3JtIGF0dHJpYnV0ZU5hbWU9InRyYW5zZm9ybSIgZHVyPSIxLjVzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIgdHlwZT0icm90YXRlIiB2YWx1ZXM9IjAgMTIgMTI7MzYwIDEyIDEyIi8+PC9wYXRoPjwvc3ZnPg=='
-const imageLoaded = ref(false)
-const project = ref(props.project)
 
-function handleImageLoad() {
-  imageLoaded.value = true
-}
+const imageFailed = ref(false)
+
+watch(() => props.project.image, () => {
+  imageFailed.value = false
+})
 
 function handleImageError() {
-  imageLoaded.value = true // 加载失败也表示图片加载完成
-  project.value.image = errorImage // 加载失败时显示的默认图片
+  imageFailed.value = true
 }
 </script>
 
@@ -35,79 +22,65 @@ function handleImageError() {
   <a
     :href="project.link"
     target="_blank"
-    class="nav_a_wrap h-full flex flex-col rounded-md bg-[#f7f7f7b5] p2 text-gray-400"
-    hover="bg-white border border-gray-800! shadow-md"
-    dark="bg-zinc-900 hover:bg-black hover:border-slate-800!"
+    rel="noopener noreferrer"
+    class="nav-card h-full flex items-center gap-2 border border-gray-200/60 rounded-lg bg-gray-50 px-2.5 py-2.5 text-gray-900 hover:text-gray-900! dark:border-gray-800 dark:bg-zinc-900 dark:text-gray-100 dark:hover:text-gray-100!"
   >
-    <div class="relative w-full flex">
-      <div
-        v-if="project.image ?? project.icon"
-        class="h-10 w-10 flex items-center justify-center rounded-md bg-[#e5e7eb4d] dark:bg-zinc-700"
+    <div class="h-9 w-9 shrink-0 flex items-center justify-center rounded-md bg-gray-200/45 text-gray-500 dark:bg-zinc-800 dark:text-gray-300">
+      <span v-if="project.icon" :class="project.icon" class="h-5 w-5" aria-hidden="true" />
+      <img
+        v-else-if="project.image && !imageFailed"
+        class="image-icon h-5 w-5 rounded object-contain grayscale"
+        :src="project.image"
+        alt=""
+        loading="lazy"
+        decoding="async"
+        @error="handleImageError"
       >
-        <span v-if="project.icon" :class="`${project.icon} flex-1`" />
-        <div v-if="project.image" class="image-icon w-6 text-center grayscale">
-          <img v-if="!imageLoaded" class="rounded-lg" :src="loadingImage">
-          <img
-            v-show="imageLoaded"
-            class="inline-block rounded-lg"
-            :src="project.image"
-            @load="handleImageLoad"
-            @error="handleImageError"
-          >
-        </div>
-      </div>
-      <div flex items-center overflow-hidden>
-        <div
-          class="line-clamp-1 text-ellipsis pl-2 text-base font-size-3.8"
-          data-name
-        >
-          {{ project.name }}
-        </div>
-      </div>
-      <div
-        v-for="tag in project.tags"
-        :key="tag"
-        class="absolute hidden rounded-lg px-1 md:right-1 md:inline-flex"
-        style="font-size: 13px"
-      >
-        {{ tag }}
-      </div>
+      <span v-else class="i-ri-link-m h-5 w-5" aria-hidden="true" />
     </div>
-    <div class="peer">
-      <div
-        v-if="project.desc"
-        class="text-e mt-1 border-t border-gray-200 pt-1 text-sm font-normal op50 dark:border-gray-800"
-      >
-        {{ project.desc }}
+    <div class="min-w-0 flex-1">
+      <div class="flex items-center gap-2">
+        <h4 class="min-w-0 truncate text-sm font-medium leading-5" data-name>
+          {{ project.name }}
+        </h4>
+        <span v-for="tag in project.tags" :key="tag" class="shrink-0 text-[11px] text-gray-500 dark:text-gray-400">
+          {{ tag }}
+        </span>
       </div>
+      <p v-if="project.desc" class="truncate text-[11px] leading-4 text-gray-500 dark:text-gray-400" :title="project.desc">
+        {{ project.desc }}
+      </p>
     </div>
   </a>
 </template>
 
 <style scoped>
-.text-e {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
+.nav-card {
+  min-height: 64px;
+  transition: background-color 150ms, border-color 150ms;
 }
 
-.nav_a_wrap:hover .image-icon {
+.nav-card:hover {
+  border-color: #d1d5db;
+  background-color: #f3f4f6;
+}
+
+.dark .nav-card:hover {
+  border-color: #3f3f46;
+  background-color: #27272a;
+}
+
+.nav-card:hover .image-icon {
   --uno: grayscale-0;
 }
 
-.nav_a_wrap .peer {
-  opacity: 0;
-  visibility: hidden;
-  width: 0;
-  height: 0;
+.nav-card h4,
+.nav-card p {
+  margin: 0;
 }
 
-.nav_a_wrap:hover .peer {
-  opacity: 1;
-  visibility: visible;
-  width: auto;
-  height: auto;
-  transition: all 0.8s ease;
+.nav-card:focus-visible {
+  outline: 2px solid var(--c-focus-ring);
+  outline-offset: 3px;
 }
 </style>

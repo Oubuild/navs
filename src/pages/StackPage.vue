@@ -39,15 +39,30 @@ useHead(() => ({
   <div v-if="stack">
     <h1 class="sr-only">{{ stack.title }} - RYANUO 导航</h1>
     <NavsTabs />
-    <!-- 分类跳转：代替原来的可拖动目录浮层，不遮挡正文，移动端也好用 -->
-    <nav class="group-nav mx-auto mb-6 max-w-300 at-lg:max-w-212 text-gray-500 dark:text-gray-400">
-      <a
-        v-for="group in stack.groups"
-        :key="group.title"
-        :href="`#${slug(group.title)}`"
-      >{{ group.title }}</a>
-    </nav>
-    <NavsList :groups="stack.groups" />
+    <div v-if="stack.sections?.length" class="mx-auto max-w-300 at-lg:max-w-212">
+      <h1 class="mb-8 text-2xl font-semibold text-gray-900 dark:text-gray-100">
+        {{ stack.title }}
+      </h1>
+      <NavsList :groups="[]" class="mb-2" />
+      <section v-for="section in stack.sections" :key="section.title" class="mb-10 last:mb-0">
+        <h2 class="mb-5 text-xl font-semibold text-gray-900 dark:text-gray-100">
+          <span class="mr-2 text-sm font-normal text-gray-400">{{ section.no }}.</span>
+          {{ section.title }}
+        </h2>
+        <NavsList :groups="section.groups" :show-recent="false" />
+      </section>
+    </div>
+    <template v-else>
+      <!-- 其他技术栈保留原来的分类跳转 -->
+      <nav class="group-nav mx-auto mb-6 max-w-300 at-lg:max-w-212 text-gray-500 dark:text-gray-400">
+        <a
+          v-for="group in stack.groups"
+          :key="group.title"
+          :href="`#${slug(group.title)}`"
+        >{{ group.title }}</a>
+      </nav>
+      <NavsList :groups="stack.groups" />
+    </template>
   </div>
 </template>
 
